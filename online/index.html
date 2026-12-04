@@ -97,7 +97,7 @@ inp.addEventListener("input", ciz);
 inp.addEventListener("keydown", e => { if (e.key === "Enter" && !bPdf.disabled) bPdf.click(); });
 
 Promise.all([
-  new Promise((ok, h) => { sablon.onload = ok; sablon.onerror = h; sablon.src = "sablon.jpg"; }),
+  new Promise((ok, h) => { sablon.onload = ok; sablon.onerror = h; sablon.src = "sablon_v2.jpg"; }),
   document.fonts.load("italic 600 50px Fraunces")
 ]).then(() => { hazir = true; ciz(); }).catch(() => { uyari.textContent = "Belge şablonu yüklenemedi, sayfayı yenileyin."; });
 </script>
